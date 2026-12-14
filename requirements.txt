@@ -1,0 +1,3 @@
+requests        # לסוכן ה-API
+google-genai    # לסוכן ה-SDK
+truststore      # תעודות SSL דרך Windows (בשביל NetFree)
